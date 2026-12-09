@@ -13,9 +13,12 @@ LI_6_MASS_KG = 9.98834e-27
 #Taken from https://physics.nist.gov/cgi-bin/cuu/Value?hbar
 H_BAR_MKS = 1.054572e-34
 
+#Data from 2022 CODATA (https://doi.org/10.1063/5.0279860)
+LI_G_J = 2.0023193
+
+
 #Data from https://jet.physics.ncsu.edu/techdocs/pdf/PropertiesOfLi.pdf
 LI_HYPERFINE_CONSTANT_MHZ = 152.1368
-LI_G_J = 2.0023010
 LI_G_I = 0.0004476540
 LI_I = 1
 LI_F_PLUS = LI_I + 0.5
